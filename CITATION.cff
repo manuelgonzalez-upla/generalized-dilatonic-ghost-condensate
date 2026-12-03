@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the accompanying article."
+title: "Generalizing the interacting dilatonic ghost condensate as a dark energy model"
+type: software
+authors:
+  - family-names: Gonzalez-Espinoza
+    given-names: Manuel
+  - family-names: Herrera
+    given-names: Ramon
+  - family-names: Casimiro
+    given-names: Johan
+preferred-citation:
+  type: article
+  title: "Generalizing the interacting dilatonic ghost condensate as a dark energy model"
+  authors:
+    - family-names: Gonzalez-Espinoza
+      given-names: Manuel
+    - family-names: Herrera
+      given-names: Ramon
+    - family-names: Casimiro
+      given-names: Johan
+  year: 2026
+  month: 6
+  doi: 10.48550/arXiv.2606.28288
+  url: https://arxiv.org/abs/2606.28288
